@@ -15,7 +15,7 @@ Flutter Wiki
 - [[Style guide for Flutter repo]]
 - [[Running and writing tests]]
 
-## Framework repo
+## Minitel Toolbox repo
 - [[Setting up the development environment]]
 - [[Using the Dart analyzer]]
 - [[Test coverage]]
