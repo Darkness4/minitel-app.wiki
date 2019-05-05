@@ -1,0 +1,1 @@
+Minitel Toolbox • [Write Test Find Bug](https://github.com//Darkness4/minitel-app/wiki/Style-guide-for-Flutter-repo#write-test-find-bug) • [Embrace the Yak Shave](https://github.com//Darkness4/minitel-app/wiki/Style-guide-for-Flutter-repo#lazy-programming)
