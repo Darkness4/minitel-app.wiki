@@ -8,7 +8,7 @@ If you intend to contribute to Flutter, welcome! You are encouraged to start wit
 
 ## Index of notable sections
 
-* [Engineering Philosophy](https://github.com/minitel-app/wiki/Style-guide-for-Flutter-repo#philosophy)
-* [Plugin compatibility policy](https://github.com/minitel-app/wiki/Style-guide-for-Flutter-repo#plugin-compatibility)
-* [Reviewing code](https://github.com/minitel-app/wiki/Tree-hygiene#how-to-review-code)
-* [Submitting code, process for](https://github.com/minitel-app/wiki/Tree-hygiene#overview)
+* [Engineering Philosophy](https://github.com/Darkness4/minitel-app/wiki/Style-guide-for-Flutter-repo#philosophy)
+* [Plugin compatibility policy](https://github.com/Darkness4/minitel-app/wiki/Style-guide-for-Flutter-repo#plugin-compatibility)
+* [Reviewing code](https://github.com/Darkness4/minitel-app/wiki/Tree-hygiene#how-to-review-code)
+* [Submitting code, process for](https://github.com/Darkness4/minitel-app/wiki/Tree-hygiene#overview)
