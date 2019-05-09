@@ -6,8 +6,8 @@ Flutter Wiki
 - [[Home]] of the Wiki
 - [flutter.dev](https://flutter.dev/)
 - [Roadmap](https://github.com/Darkness4/minitel-app/projects)
-- [Contributor Guide](https://github.com/flutter/flutter/blob/master/CONTRIBUTING.md)
-- [Code of Conduct](https://github.com/flutter/flutter/blob/master/CODE_OF_CONDUCT.md)
+- [Contributor Guide](https://github.com/Darkness4/minitel-app/blob/develop/CONTRIBUTING.md)
+- [Code of Conduct](https://github.com/Darkness4/minitel-app/blob/develop/CODE_OF_CONDUCT.md)
 
 ## Process
 - Our [[Values]]
