@@ -1,7 +1,7 @@
 # Minitel postmortem: Gateway ARP Poisoning 2019-02-26
 
-Status: {draft|final}<br>
-Owners: {who drove the incident resolution}
+Status: final<br>
+Owners: POLLART Valentin, BITSCHY Florent
 
 ## Summary
 
