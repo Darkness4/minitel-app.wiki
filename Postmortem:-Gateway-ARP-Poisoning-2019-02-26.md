@@ -11,7 +11,7 @@ Date/time: 2019-02-26 22:00<br>
 Duration: 10 days<br>
 User impact: Résidence
 
-## Timeline (all times in PST/PDT)
+## Timeline
 
 ### 2019-02-26
 
