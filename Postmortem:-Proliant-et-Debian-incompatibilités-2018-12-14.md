@@ -15,14 +15,14 @@ User impact: Minitel
 
 ### 2018-12-14
 
-00:00 - Proliant down. **&lt;START OF THE OPERATIONS&gt;**
+00:00 - Proliant down. **&lt;START OF THE OPERATIONS&gt;**<br>
 01:00 - Installation de Debian Stretch<br>
-02:00 - Installation des composants Docker, DHCP, etc.
-03:00 - Crash soudain.  **&lt;START OF OUTAGE&gt;**
-04:00 - Installation via UNetbootin, sans succès.
-05:00 - Installation de Ubuntu LTS 18.04. **&lt;END OF OUTAGE&gt;**
-06:00 - Installation des composants Docker, DHCP, etc., utilisation d'un proxy HTTP pour bypass la censure.
-08:30 - DHCP Pseudo-opérationnel.
+02:00 - Installation des composants Docker, DHCP, etc.<br>
+03:00 - Crash soudain.  **&lt;START OF OUTAGE&gt;**<br>
+04:00 - Installation via UNetbootin, sans succès.<br>
+05:00 - Installation de Ubuntu LTS 18.04. **&lt;END OF OUTAGE&gt;**<br>
+06:00 - Installation des composants Docker, DHCP, etc., utilisation d'un proxy HTTP pour bypass la censure.<br>
+08:30 - DHCP Pseudo-opérationnel.<br>
 
 ## Impact
 
