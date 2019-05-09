@@ -11,7 +11,7 @@ Date/time: 2018-12-14 01:00<br>
 Duration: 6 hours<br>
 User impact: Minitel
 
-## Timeline (all times in PST/PDT)
+## Timeline
 
 ### 2018-12-14
 
