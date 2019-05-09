@@ -11,7 +11,7 @@ Date/time: {YYYY-MM-DD HH:MM}<br>
 Duration: {time from initial breakage to final resolution}<br>
 User impact: {who was affected by the incident}
 
-## Timeline (all times in PST/PDT)
+## Timeline
 
 ### 1900-01-01
 
