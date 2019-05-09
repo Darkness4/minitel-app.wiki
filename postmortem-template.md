@@ -1,4 +1,4 @@
-# Flutter postmortem: {Incident Title}
+# Minitel postmortem: {Incident Title}
 
 Status: {draft|final}<br>
 Owners: {who drove the incident resolution}
