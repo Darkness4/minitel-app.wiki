@@ -38,10 +38,23 @@ Run the following steps to set up your environment:
    you fetch from the master repository, not your clone, when running `git fetch`
    et al.)
 
-8. Run `flutter packages get` This will fetch all the packages that Minitel Toolbox
+8. `git fetch upstream` Fetch it now
+
+9. `git checkout upstream/master -b <name_of_your_branch>` Create your own branch named after your patch.
+
+10. Run `flutter packages get` This will fetch all the packages that Minitel Toolbox
    depends on.
 
-Next steps:
+11. Hack away
 
  * [[Style guide for Flutter repo]], to learn how to write code for Flutter.
  * [[Tree hygiene]], to learn about how to submit patches.
+
+12. `git commit -a -m "<Theme>: <your informative commit message>"` (eg.: `"Gateway: Deleted"`)
+
+13. Send us a pull request:
+
+* Go to https://github.com/Darkness4/minitel-app/tree/develop and click the
+  "Compare & pull request" button. (only the code owner has the right to push to `master`)
+
+
