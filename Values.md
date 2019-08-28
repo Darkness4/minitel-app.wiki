@@ -1,4 +1,4 @@
-# Flutter's core values
+# Flutter's and Minitel's core values
 
 ## Build the best way to develop user interfaces.
 
@@ -17,9 +17,9 @@ The best way to develop user interfaces is _extensible_, so that we are not a ba
 
 ## Focus on the user and all else will follow.
 
-Our user is the developer. Our developer's user is the end user of the application written with Flutter.
+Our user is the end user of the application written with Flutter.
 
-Our first priority is to our developer's user, the end user. Our second priority is to our user, the developer.
+Our first priority is to the end user. Our second priority is the developer.
 
 Caring about the end user means having high quality support for accessibility, top performance, stability, high fidelity and compatibility with the user's platform, supporting low-end devices, and so forth.
 
