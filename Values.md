@@ -1,4 +1,4 @@
-# Flutter's and Minitel's core values
+# Minitel's core values
 
 ## Build the best way to develop user interfaces.
 
