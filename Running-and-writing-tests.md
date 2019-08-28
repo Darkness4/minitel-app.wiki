@@ -30,6 +30,6 @@ paused state and wait for connection from a debugger. This option lets you set b
 before the test runs.
 
 Instrumented tests run with `flutter drive --target=test_driver/app.dart --driver=test_driver/*_test.dart`
-run on an emulator or your own device.
+run on an emulator or your own device. You can run all the tests by using [test_integration.sh](https://github.com/Darkness4/minitel-app/blob/master/test_integration.sh).
 
 To learn how to see how well tested the codebase is, see [[Test coverage]].
