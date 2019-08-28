@@ -4,19 +4,16 @@ analyzer.
 If your IDE supports doing this automatically (e.g. using Android Studio with the Flutter plugin),
 then that is the easiest solution.
 
-Alternatively, you can use the `flutter analyze --flutter-repo` tool on the console. When using the
-console, you will want to manually run `flutter update-packages` each time you update your tree, so
+Alternatively, you can use the `flutter analyze` tool on the console. When using the
+console, you will want to manually run `flutter pub get` each time you update your tree, so
 that the `pubspec.yaml` files are processed to obtain all the dependencies for every package in the
 repository. If you don't do this, you may get bogus error messages about core classes like `Offset`
 from `dart:ui`. This is because `flutter analyze` does not automatically attempt to update dependencies,
 since doing so can take a long time and is only necessary when the tree has been updated.
 
-For a one-off, use `flutter analyze --flutter-repo`.
+For a one-off, use `flutter analyze`.
 
-For continuous analysis, use `flutter analyze --flutter-repo --watch`.
-
-If you omit the `--flutter-repo` option you may end up in a confusing state because that will
-assume you want to check a single package and the flutter repository has several packages.
+For continuous analysis, use `flutter analyze --watch`.
 
 If you want to see how many members are missing dartdocs, provide the additional argument `--dartdocs`.
 
