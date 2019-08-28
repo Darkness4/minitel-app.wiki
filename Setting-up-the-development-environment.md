@@ -22,7 +22,7 @@ Run the following steps to set up your environment:
 1. Ensure that `adb` (from the Android platform tools) is in your path (e.g.,
    that `which adb` prints sensible output).
 
-2. Fork `https://github.com/Darkness4/minitel-app` into your own GitHub account.
+2. Fork `https://github.com/Darkness4/minitel-app/tree/develop` into your own GitHub account.
    If you already have a fork, and are now installing a development environment 
    on a new machine, make sure you've updated your fork so that you don't use 
    stale configuration options from long ago.
@@ -40,7 +40,7 @@ Run the following steps to set up your environment:
 
 8. `git fetch upstream` Fetch it now
 
-9. `git checkout upstream/master -b <name_of_your_branch>` Create your own branch named after your patch.
+9. `git checkout upstream/develop -b <name_of_your_branch>` Create your own branch named after your patch.
 
 10. Run `flutter packages get` This will fetch all the packages that Minitel Toolbox
    depends on.
