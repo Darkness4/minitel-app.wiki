@@ -1,4 +1,4 @@
-# Minitel Toolbox Wiki
+Minitel Toolbox Wiki
 ====================
 
 - [[Home]] of the Wiki
