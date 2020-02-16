@@ -7,6 +7,10 @@ Minitel Toolbox Wiki
 - [Contributor Guide](https://github.com/Darkness4/minitel-app/blob/develop/CONTRIBUTING.md)
 - [Code of Conduct](https://github.com/Darkness4/minitel-app/blob/develop/CODE_OF_CONDUCT.md)
 
+## Source Code Documentation
+
+- [[Project Files Tour]]
+
 ## Process
 - Our [[Values]]
 - [[Tree hygiene]]
