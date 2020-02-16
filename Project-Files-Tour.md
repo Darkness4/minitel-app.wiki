@@ -157,11 +157,11 @@ Avant de continuer. Voir les [fichiers manquants](#fichiers-manquants) afin de d
 
 ## Permissions de l'application
 
-``./android/app/src/debug/AndroidManifest.xml` contient les permissions en debug.
+`./android/app/src/debug/AndroidManifest.xml` contient les permissions en debug.
 
-``./android/app/src/profile/AndroidManifest.xml` contient les permissions en performance profiling.
+`./android/app/src/profile/AndroidManifest.xml` contient les permissions en performance profiling.
 
-``./android/app/src/main/AndroidManifest.xml` contient **permissions en général**. Contient également d'autres configurations. Voir la [documentation Android sur  AndroidManifest.xml](https://developer.android.com/guide/topics/manifest/manifest-intro).
+`./android/app/src/main/AndroidManifest.xml` contient **permissions en général**. Contient également d'autres configurations. Voir la [documentation Android sur  AndroidManifest.xml](https://developer.android.com/guide/topics/manifest/manifest-intro).
 
 `./android/app/src/main/res/` contient les ressources spécifique à Android comme les couleurs principales de l'application, logo et autres images.
 
