@@ -1,8 +1,6 @@
-# Project Files Tour
-
 Parce qu'il y a trop de fichiers.
 
-## Fichiers Manquants
+# Fichiers Manquants
 
 Commençons par **ce qu'il n'y a pas** et qui est **nécessaire au déploiement**.
 
@@ -27,7 +25,7 @@ Commençons par **ce qu'il n'y a pas** et qui est **nécessaire au déploiement*
 
 Le setup du KeyStore se fait en suivant le [guide de Google](https://developer.android.com/studio/publish/app-signing#sign-apk) ou le [guide de Oracle](https://docs.oracle.com/cd/E19509-01/820-3503/ggfen/index.html).
 
-## Vue Globale
+# Vue Globale
 
 ```txt
 .
@@ -63,13 +61,13 @@ Le setup du KeyStore se fait en suivant le [guide de Google](https://developer.a
 └── test_integration.sh
 ```
 
-### Git
+## Git
 
 `.git`, `.gitignore` et différents `.gitkeep`. Il n'y aura aucune explication. Voir **[Git](https://git-scm.com/doc)**.
 
-### Lié au développement
+## Lié au développement
 
-#### Dossiers
+### Dossiers
 
 `.devcontainer` permet de faire du développement dans un container. Voir le [guide de VSCode](https://code.visualstudio.com/docs/remote/containers).
 
@@ -87,21 +85,21 @@ Le setup du KeyStore se fait en suivant le [guide de Google](https://developer.a
 
 `test_driver` contient les tests d'intégrations.
 
-#### Fichiers
+### Fichiers
 
-##### Internationalisation
+#### Internationalisation
 
 `1.dart_to_arb.sh` permet de générer des templates pour l'internationalisation. Les fichiers générés sont stockées dans un dossier `./assets/l10n`.
 
 `2.arb_to_dart.sh` permet de générer le codes liés aux templates de l'internationalisation. Les fichiers générés sont stockés dans `./lib/core/constants/l10n`
 
-##### Analyzer et gestion de paquets
+#### Analyzer et gestion de paquets
 
 `analysis_options.yaml` paramètre le `flutter analyzer`
 
 `pubspec.yaml` est le gestionnaire de version des paquets. **C'est là que l'on change la version de l'application, des versions de paquets et des dépendances de développement.** Voir le guide de Flutter sur la [gestion des paquets](https://flutter.dev/docs/development/packages-and-plugins/using-packages), [l'ajout d'assets](https://flutter.dev/docs/development/ui/assets-and-images) et le [fichier en elle-même](https://dart.dev/tools/pub/pubspec).
 
-##### Tests unitaires et intégrations
+#### Tests unitaires et intégrations
 
 `test_coverage.sh` pour lancer les tests unitaires avec coverage et génération d'un site web. Voir [genhtml](https://linux.die.net/man/1/genhtml).
 
@@ -109,9 +107,9 @@ Le setup du KeyStore se fait en suivant le [guide de Google](https://developer.a
 
 `resize_test_integration.sh`  permet de rétrécir les captures générés par les tests d'intégrations.
 
-### Lié à Github et au CI/CD
+## Lié à Github et au CI/CD
 
-#### Dossiers
+### Dossiers
 
 `.ci-scripts` contient des scripts pour alimenter les containers lors de certaines phases dans la pipeline CI/CD.
 
@@ -119,7 +117,7 @@ Le setup du KeyStore se fait en suivant le [guide de Google](https://developer.a
 
 `docs` contient des images pour la documentation Github et Play Store.
 
-#### Fichiers
+### Fichiers
 
 `.coveralls.yml` lié à la publication du score des tests unitaires.
 
@@ -127,7 +125,7 @@ Le setup du KeyStore se fait en suivant le [guide de Google](https://developer.a
 
 `AUTHORS`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `LICENSE`, `PRIVACY_POLICY.md` et `README.md` sont des fichiers de documentation et législation.
 
-## Android
+# Android
 
 Avant de continuer. Voir les [fichiers manquants](#fichiers-manquants) afin de déployer sur Android.
 
@@ -157,7 +155,7 @@ Avant de continuer. Voir les [fichiers manquants](#fichiers-manquants) afin de d
 └── settings.gradle
 ```
 
-### Permissions de l'application
+## Permissions de l'application
 
 ``./android/app/src/debug/AndroidManifest.xml` contient les permissions en debug.
 
@@ -167,13 +165,13 @@ Avant de continuer. Voir les [fichiers manquants](#fichiers-manquants) afin de d
 
 `./android/app/src/main/res/` contient les ressources spécifique à Android comme les couleurs principales de l'application, logo et autres images.
 
-### Android Code Spécifique
+## Android Code Spécifique
 
 `./android/app/src/main/kotlin/com/minitel/toolbox/MainActivity.kt`
 
 **Peut** contenir du code spécifique. Mais il ne contient que le `FlutterActivity` en tant que `MainActivity`.
 
-### Gradle
+## Gradle
 
 Gradle est un système de build pour Android. 
 
@@ -191,19 +189,19 @@ Plus d'info sur [Developer Android](https://developer.android.com/studio/release
 
 `./android/app/src/proguard-rules.pro` contient une whitelist contre optimisation de code. Voir [Code Shrinking](https://developer.android.com/studio/build/shrink-code) de Android.
 
-### Références
+## Références
 
 Pour plus d'information voir : [Build and release an Android app](https://flutter.dev/docs/deployment/android) de la documentation Flutter.
 
-## iOS
+# iOS
 
 Pas de documentation. Application non supporté.
 
-## Web
+# Web
 
 Pas de documentation. Application non supporté.
 
-## Flutter Lib
+# Flutter Lib
 
 Contient ici, le code de l'application. Voir la section dédiée à la description complète de l'application.
 
